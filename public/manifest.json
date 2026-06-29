@@ -1,0 +1,16 @@
+{
+  "name": "FR Translator",
+  "short_name": "FR Translator",
+  "description": "Translate English to FR Language and back. A unique cipher using only the letters F and R.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
